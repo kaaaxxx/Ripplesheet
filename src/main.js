@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import gsap from 'gsap';
 import vertex from "./shaders/vertex.glsl";
 import fragment from "./shaders/fragment.glsl";
+import { clear } from 'node:console';
 
 class Site {
     constructor({ dom }) {
